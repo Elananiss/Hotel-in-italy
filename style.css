@@ -1,0 +1,91 @@
+.main-menu{
+    width: 1000px;
+    list-style: none;
+    padding: 0;
+    font-size: 24px;
+    margin: 0 auto;
+}
+.main-menu li{
+    display: block;
+    margin: 0;
+    padding: 0;
+    float: left;
+    
+}
+.main-menu a{
+    color: white;
+    background: gray;
+    text-decoration: none;
+    padding: 10px;
+    margin: 0;
+    outline: none;
+}
+.main-menu a:hover{
+    background: #2b2b2b;
+}
+.logo {
+    background: left / cover url('https://expertitaly.ru/wp-content/uploads/2014/12/0615810518-750x350.jpg');
+    display: flex;
+    height: 120px;
+    align-items: center;
+    justify-content: center;
+    font: bold calc(1em + 2 * (100vw - 120px) / 100) 'Dancing Script', fantasy;
+    color: #ff0083;
+    text-shadow: #000 2px 2px 0.2rem;
+}
+
+header  h1 {
+    margin-bottom: 0;
+}
+header {
+    font: bold calc(0.025 * (100vw)) Arial, sans-serif;
+}
+article {
+    min-height: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    background-color: #45a1ff;
+    color: #fff;
+}
+body {
+	color: white;
+  text-shadow: 1px 1px 2px black;
+  font-size; 
+}
+
+h1 {
+	color: #ffffff;
+}
+p {
+	color: rgb(0,0,255);
+}
+h1 { 
+  font-size: large;
+  }
+h2 { 
+  font-size:large;
+  }
+h3 { 
+  font-size: large;
+  }
+h4 { 
+  font-size: large;
+  }
+h5 { 
+  font-size: large;
+  }
+ul li {
+    display: inline; 
+   } 
+.prokrutka {
+height: 200px; 
+background: #fff;
+border: 1px solid #C1C1C1; 
+overflow-y: scroll; 
+}     
